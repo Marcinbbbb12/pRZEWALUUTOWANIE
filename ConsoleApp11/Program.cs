@@ -1,4 +1,20 @@
-﻿using System;
+/* 
+***********************************************
+klasa: Produkty
+opis:  Klasa reprezentuje sklep internetowy, który przechowuje ceny produktów 
+       w obcej walucie oraz umożliwia przewalutowanie wybranego produktu na PLN.
+
+pola:
+    ceny – tablica przechowująca ceny produktów w walucie obcej
+    liczbaProduktow – przechowuje liczbę dostępnych produktów
+    waluta – informacja o aktualnej walucie (EUR lub USD)
+    wynikPrzeliczenia – przechowuje wynik przewalutowanej ceny na PLN
+
+autor: <tu wpisz swój numer zdającego / PESEL>
+***********************************************
+*/
+
+using System;
 
 class Produkty
 {
@@ -57,3 +73,4 @@ class Program
         Console.ReadKey();
     }
 }
+
